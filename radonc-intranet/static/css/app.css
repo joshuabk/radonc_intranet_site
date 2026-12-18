@@ -1,7 +1,7 @@
 /* ============================================================
    Radiation Oncology Intranet — design system
    Palette — matched to Northside Hospital (Atlanta) branding
-     --ink        #002d52   Northside navy: sidebar / display text
+     --ink        #002856   Northside navy: sidebar / display text
      --paper      #f4f6f8   app background
      --card       #ffffff   surfaces
      --beam       #5aa732   Northside green: signature accent ("beam line")
@@ -14,7 +14,7 @@
    ============================================================ */
 
 :root {
-  --ink: #002d52;
+  --ink: #002856;
   --ink-2: #013a68;
   --ink-soft: #3b5d7d;
   --paper: #f4f6f8;
@@ -34,7 +34,7 @@
   --blue-soft: #e1ebf5;
   --radius: 8px;
   --radius-lg: 12px;
-  --shadow: 0 1px 2px rgba(0, 45, 82, .06), 0 4px 14px rgba(0, 45, 82, .05);
+  --shadow: 0 1px 2px rgba(0, 40, 86, .06), 0 4px 14px rgba(0, 40, 86, .05);
   --font: "Segoe UI", "Segoe UI Variable Text", -apple-system, "Helvetica Neue", Arial, sans-serif;
   --mono: Consolas, "Cascadia Mono", "SF Mono", Menlo, monospace;
   --sidebar-w: 248px;
@@ -78,6 +78,7 @@ a:hover { text-decoration: underline; }
   text-decoration: none;
 }
 .wordmark:hover { text-decoration: none; }
+.wordmark .logo { display: block; width: 100%; max-width: 208px; height: auto; margin-bottom: 56px; }
 .wordmark .org {
   display: block;
   font-size: 11px;
@@ -184,6 +185,8 @@ a:hover { text-decoration: underline; }
 .page-head h1 { margin: 0; font-size: 24px; font-weight: 650; letter-spacing: -.015em; }
 .page-head .sub { color: var(--muted); margin-top: 4px; max-width: 70ch; }
 .page-head .actions { float: right; }
+.page-head.with-logo { display: flex; align-items: center; gap: 16px; }
+.page-head .page-logo { height: 52px; width: auto; flex-shrink: 0; }
 
 /* ------------------------------------------------ cards & grids */
 .card {
@@ -213,7 +216,7 @@ a:hover { text-decoration: underline; }
 /* feature tiles (home) */
 .tile {
   display: block;
-  padding: 16px 18px;
+  padding: 24px 26px;
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
@@ -223,16 +226,16 @@ a:hover { text-decoration: underline; }
 }
 .tile:hover { text-decoration: none; border-color: var(--beam); transform: translateY(-1px); }
 .tile .tile-icon {
-  width: 34px; height: 34px;
+  width: 46px; height: 46px;
   display: grid; place-items: center;
-  border-radius: 8px;
+  border-radius: 10px;
   background: var(--ink);
   color: var(--beam);
-  margin-bottom: 10px;
+  margin-bottom: 14px;
 }
-.tile .tile-icon svg { width: 18px; height: 18px; }
-.tile h3 { margin: 0 0 4px; font-size: 15px; font-weight: 650; }
-.tile p { margin: 0; font-size: 13px; color: var(--muted); }
+.tile .tile-icon svg { width: 24px; height: 24px; }
+.tile h3 { margin: 0 0 6px; font-size: 21px; font-weight: 650; }
+.tile p { margin: 0; font-size: 16px; color: var(--muted); }
 
 /* ------------------------------------------------ tables */
 .table-wrap { overflow-x: auto; }
@@ -315,6 +318,7 @@ table.data tr:hover td { background: #f8fafb; }
 .linkrow .li-icon { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 7px; background: var(--paper); color: var(--ink-soft); flex-shrink: 0; }
 .linkrow .li-icon svg { width: 16px; height: 16px; }
 .linkrow .li-main { flex: 1; min-width: 0; }
+.linkrow .li-main a.title, .linkrow .li-main strong { font-size: 18px; }
 .linkrow .li-main a.title { font-weight: 600; color: var(--text); }
 .linkrow .li-main a.title:hover { color: var(--teal); }
 .linkrow .li-desc { font-size: 13px; color: var(--muted); }

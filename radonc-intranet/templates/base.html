@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}{{ SITE_NAME }}{% endblock %}</title>
-  <link rel="stylesheet" href="{% static 'css/app.css' %}">
+  <link rel="stylesheet" href="{% static 'css/app.css' %}?v=20261218l">
   <link rel="icon" href="{% static 'img/favicon.svg' %}" type="image/svg+xml">
   {% block extra_head %}{% endblock %}
 </head>
@@ -14,7 +14,7 @@
 
   <aside class="sidebar no-print">
     <a class="wordmark" href="{% url 'core:home' %}">
-      <span class="org">{{ ORG_NAME }}</span>
+      <img class="logo" src="{% static 'img/nci-logo-white.png' %}" alt="Northside Hospital Cancer Institute">
       <span class="site">{{ SITE_NAME }}</span>
     </a>
     <hr class="beamline">

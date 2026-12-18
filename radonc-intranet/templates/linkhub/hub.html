@@ -1,10 +1,13 @@
 {% extends "base.html" %}
+{% load static %}
 {% block title %}Link Hub · {{ SITE_NAME }}{% endblock %}
 {% block content %}
-<div class="page-head">
-  <div class="eyebrow">Link hub</div>
-  <h1>Applications &amp; documents</h1>
-  <p class="sub">Application links</p>
+<div class="page-head with-logo">
+  <img class="page-logo" src="{% static 'img/nh-logo.png' %}" alt="Northside Hospital">
+  <div>
+    <div class="eyebrow">Link hub</div>
+    <h1>Applications &amp; Documents</h1>
+  </div>
 </div>
 
 {% if categories %}
